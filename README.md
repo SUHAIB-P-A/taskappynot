@@ -1,16 +1,49 @@
-# taskapp
+# Flutter Machine Test
 
-A new Flutter project.
-
+A Flutter application implementing login validation, API integration using Dio, infinite scrolling, search functionality, and post detail display — structured with GetX for state management and navigation.
 ## Getting Started
 
 This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+🚀 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🔐 Login Screen
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Email + password validation
+GetX state management
+Navigation to Home on successful login
+
+📄 Home Screen
+
+Fetch posts using Dio
+Infinite scrolling with pagination
+Search filter for titles
+Pull-to-refresh
+Navigate to detailed post screen
+
+📝 Post Detail Screen
+
+Shows full post content
+Supports:
+Passing complete Post object
+Fetching by ID if needed
+
+
+🧱 Tech Stack
+
+Flutter
+GetX (state management & routing)
+Dio (network handling)
+JSONPlaceholder API
+
+🔌 API Endpoints
+Feature	Endpoint
+Paginated Posts	/posts
+Get Single Post	/posts/{id}
+
+# ▶️ How to Run
+flutter pub get
+flutter run
+
+
+

@@ -1,6 +1,6 @@
 # Flutter Machine Test
 
-A Flutter application implementing login validation, API integration using Dio, infinite scrolling, search functionality, and post detail display — structured with GetX for state management and navigation.
+A Flutter application implementing login validation, API integration using Dio, search functionality, and post detail display — structured with GetX for state management and navigation. <br>
 ## Getting Started
 
 This project is a starting point for a Flutter application.
@@ -9,17 +9,17 @@ This project is a starting point for a Flutter application.
 
 🔐 Login Screen
 
-Email + password validation
-GetX state management
-Navigation to Home on successful login
+Email + password validation <br>
+GetX state management <br>
+Navigation to Home on successful login <br>
 
 📄 Home Screen
 
-Fetch posts using Dio
-Infinite scrolling with pagination
-Search filter for titles
-Pull-to-refresh
-Navigate to detailed post screen
+Fetch posts using Dio <br>
+Infinite scrolling with pagination <br>
+Search filter for titles <br>
+Pull-to-refresh <br>
+Navigate to detailed post screen <br>
 
 📝 Post Detail Screen
 
@@ -31,18 +31,18 @@ Fetching by ID if needed
 
 🧱 Tech Stack
 
-Flutter
-GetX (state management & routing)
-Dio (network handling)
-JSONPlaceholder API
+Flutter <br>
+GetX (state management & routing) <br>
+Dio (network handling) <br>
+JSONPlaceholder API <br>
 
 🔌 API Endpoints
-Feature	Endpoint
-Paginated Posts	/posts
-Get Single Post	/posts/{id}
+Feature	Endpoint <br>
+Paginated Posts	/posts <br>
+Get Single Post	/posts/{id} <br>
 
 # ▶️ How to Run
-flutter pub get
+flutter pub get <br>
 flutter run
 
 
